@@ -1,5 +1,5 @@
 
-const API_KEY = 'AIzaSyCF1YZyfFj-PRbi2zlFsTMExxmnzVNcIGA'; // Replace with your actual Gemini API key
+const API_KEY = ''; // Replace with your actual Gemini API key
 
 const SYSTEM_PROMPT = `
 You are the AI assistant for "flow.", a premium digital agency.
